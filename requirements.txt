@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+tensorflow
+xgboost
+matplotlib
+seaborn
+plotly
+scipy
+jupyter
+ipykernel
+ipywidgets
+ipython
